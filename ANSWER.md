@@ -2,6 +2,8 @@
 
 Krutika Kulkarni — Single Grain "Beat Claude" Challenge
 
+Full submission repo (artifacts, evidence log, AI disclosure): https://github.com/krutikaKulkarni-git/singlegrain-realtime-pipeline
+
 *Supporting files: [diagrams/architecture.md](./diagrams/architecture.md) · [artifact/capacity-cost-model.xlsx](./artifact/capacity-cost-model.xlsx) · [artifact/dedup_pipeline.py](./artifact/dedup_pipeline.py) · [artifact/test_plan.md](./artifact/test_plan.md)*
 
 ---
