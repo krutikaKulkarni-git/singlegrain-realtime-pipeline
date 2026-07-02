@@ -1,0 +1,14 @@
+[
+  {"event_id": "e1", "tenant_id": "t1", "anonymous_id": "a1", "event_type": "page_view", "url": "/pricing", "ts": "2026-06-30T10:00:00Z"},
+  {"event_id": "e1", "tenant_id": "t1", "anonymous_id": "a1", "event_type": "page_view", "url": "/pricing", "ts": "2026-06-30T10:00:00Z"},
+  {"event_id": "e2", "tenant_id": "t1", "anonymous_id": "a1", "event_type": "page_view", "url": "/pricing", "ts": "2026-06-30T10:02:00Z"},
+  {"event_id": "e3", "tenant_id": "t1", "anonymous_id": "a1", "event_type": "click", "url": "/pricing#cta", "ts": "2026-06-30T10:02:30Z"},
+  {"event_id": "e4", "tenant_id": "t1", "anonymous_id": "a1", "event_type": "form_submit", "url": "/pricing", "email": "krutika@example.com", "ts": "2026-06-30T10:03:00Z"},
+  {"event_id": "e5", "tenant_id": "t1", "anonymous_id": "a1", "event_type": "page_view", "url": "/pricing", "ts": "2026-06-30T10:05:00Z"},
+  {"event_id": "e6", "tenant_id": "t1", "anonymous_id": "a2", "event_type": "page_view", "url": "/home", "ts": "2026-06-30T10:06:00Z"},
+  {"event_id": "e7", "tenant_id": "t2", "anonymous_id": "b1", "event_type": "page_view", "url": "/pricing", "ts": "2026-06-30T10:07:00Z"},
+  {"event_id": "e8", "tenant_id": "t1", "event_type": "page_view", "url": "/pricing", "ts": "2026-06-30T10:08:00Z"},
+  {"event_id": "e9", "tenant_id": "t1", "anonymous_id": "a1", "event_type": "page_view", "url": "/pricing", "ts": "not-a-timestamp"},
+  {"event_id": "e10", "tenant_id": "t1", "anonymous_id": "a1", "event_type": "page_view", "url": "/pricing", "ts": "2026-06-30T10:09:00Z"},
+  {"event_id": "e3", "tenant_id": "t1", "anonymous_id": "a1", "event_type": "click", "url": "/pricing#cta", "ts": "2026-06-30T10:02:30Z"}
+]
